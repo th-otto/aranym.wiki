@@ -44,7 +44,7 @@ it is created, and then you'll have to edit it to suit your needs.
 You'll also get a default nvram setting, which is VGA monitor,
 320x200x16 colors boot screen and some other default setting for date
 format, keyboard and country. You can change it by using a nvram
-utility like //bootconf// [[(5)|afs/links]].
+utility like *bootconf* [[(5)|afs/links]].
 
 
 ## Setup the operating system ##
@@ -80,7 +80,7 @@ is not supported on your system - i.e. not win32 and Linux/Unix
 (correct me if it's wrong -, then your only option to start some Atari
 software is by using floppy disk images.
 
-The floppy image can be selected in Aranym GUI, press //Pause// (or the
+The floppy image can be selected in Aranym GUI, press *Pause* (or the
 OS-dependent key which has this feature, read the doc), and go to disk
 submenu. This is the topmost feature on this screen. Or you can edit
 the configuration file, line **Floppy=** in **[GLOBAL]** section.
@@ -90,7 +90,7 @@ But we must create one first, before ARAnyM can use it.
 [[Under Linux and maybe other Unix-like systems|afs/floppy_unix]]
 
 Under Windows you can use
-[VFD](http://chitchat.at.infoseek.co.jp/vmware/vfd.html) to create and
+[![WWW](www.png) VFD](http://chitchat.at.infoseek.co.jp/vmware/vfd.html) to create and
 mount floppy images like normal drives.
 
 ## Create and setup a hard disk image (IDE emulation) ##
