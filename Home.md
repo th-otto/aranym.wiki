@@ -1,4 +1,5 @@
-# Welcome to ARAnyM Wiki #
+Welcome to ARAnyM Wiki
+======================
 
 The intention of this [![Wiki](wiki.ico) wiki](http://en.wikipedia.org/wiki/wiki) is to make the documentation of ARAnyM better and more up-to-date. Everyone can help us improve it now.
 
