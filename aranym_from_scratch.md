@@ -1,5 +1,4 @@
-Howto create your own ARAnyM setup from scratch
-===============================================
+# Howto create your own ARAnyM setup from scratch #
 
 We, ARAnyM developers hear many horror tales about ARAnyM installation,
 configuration and setup by beginners, or even people which know a lot
@@ -8,8 +7,7 @@ about Atari computers.
 Maybe we should share knowledge about how we got a working
 configuration using ARAnyM and pure Atari software? So let's start.
 
-Compilation, getting an ARAnyM binary
--------------------------------------
+## Compilation, getting an ARAnyM binary ##
 
 If you are skilled enough to compile sources, you don't need any help,
 except for knowing which elements you need to enable at configure time.
@@ -18,8 +16,7 @@ See [[ARAnyM compile-time configuration|compilation]] for that.
 For now, I consider you got a binary for ARAnyM (either .exe or
 anything else that can be launched).
 
-First try
----------
+## First try ##
 
 If you do a fresh start (no existing configuration file), you'd better
 launch ARAnyM from a console window (the black/white thing where you
@@ -50,8 +47,7 @@ format, keyboard and country. You can change it by using a nvram
 utility like //bootconf// [[(5)|afs/links]].
 
 
-Setup the operating system
---------------------------
+## Setup the operating system ##
 
 ARAnyM is only the hardware platform on which the Atari software will
 run. And the first software to run before you can run an application is
@@ -77,8 +73,7 @@ no JIT, and using MMU slows down the m68k emulation a lot) and Lilo
 
 [[Linux/m68k configuration|afs/setup_linux]]
 
-Create and setup a floppy disk image
-------------------------------------
+## Create and setup a floppy disk image ##
 
 If your system does not have a floppy drive, or the direct floppy usage
 is not supported on your system - i.e. not win32 and Linux/Unix
@@ -98,8 +93,7 @@ Under Windows you can use
 [VFD](http://chitchat.at.infoseek.co.jp/vmware/vfd.html) to create and
 mount floppy images like normal drives.
 
-Create and setup a hard disk image (IDE emulation)
---------------------------------------------------
+## Create and setup a hard disk image (IDE emulation) ##
 
 I won't explain how to use a real hard disk from your old Atari
 computer, it is safer to use a blank disk image to test. So, I will
@@ -111,13 +105,11 @@ make it using TOS.
 
 [[Partition the hard disk image from host side, under Linux|afs/hd_partition_linux]]
 
-Direct partition access (host or image)
----------------------------------------
+## Direct partition access (host or image) ##
 
 [[Create and format ext2 filesystem in a disk image|afs/partition]]
 
-ARAnyM specific drivers
------------------------
+## ARAnyM specific drivers ##
 
 Now that you have a big hard disk image you can use and boot from, it
 is time to install ARAnyM specific drivers to improve your user
@@ -154,8 +146,7 @@ before the MiNT kernel if present.
 
 [[PCIBIOS driver|afs/nf_pci]]
 
-MiNT setup
-----------
+## MiNT setup ##
 
 MiNT is an open source multitasking kernel for Atari systems. It
 provides many modern services to applications, like networking, device
@@ -165,7 +156,7 @@ used.
 
 [[MiNT base installation|afs/mint_base]]
 
-===== Links to needed Atari softwares =====
+# Links to needed Atari softwares #
 
 [[Links page|afs/links]]
 
