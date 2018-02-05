@@ -4,7 +4,7 @@ The intention of this [![Wiki](wiki.ico) wiki](http://en.wikipedia.org/wiki/wiki
 
 
 
-[[ARAnyM main documentation|manual]]
+[[ARAnyM main documentation]](manual.md)
 
 [[ARAnym Development|development]]
 
