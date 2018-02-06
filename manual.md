@@ -593,10 +593,11 @@ your real harddrive directly.
 List of most useful partition IDs follows:
 
 | Value/ASCII character string | Type |
+|------------------------------|------|
 | GEM | Atari FAT16 (up to 31 MB) |
 | BGM | Atari FAT16 (BigGeM = more than 32 MB) |
 | LNX | Atari Linux (also "MIX" as Minix or "RAW" are supported) |
-| $6 | DOS FAT16 in IBM PC format |
+| $6  | DOS FAT16 in IBM PC format |
 | $83 | Linux in IBM PC format |
 
 For this new feature you need ARAnyM 0.9.0+ and up-to-date EmuTOS.
@@ -1430,6 +1431,11 @@ Visit [![WWW](www.png) this site](http://ftp.debian.org/dists/sarge/main/install
 for ramdisk images (initrd22.gz or initrd.gz).
 
 With correct config file you simply start "aranym-mmu -l -N" and that's it.
+
+## GEM Clipboard Integration ##
+
+[[GEM Clipboard Integration|gem_clipbrd]]
+
 
 ## Programming for ARAnyM ##
 
