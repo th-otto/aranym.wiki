@@ -1432,10 +1432,6 @@ for ramdisk images (initrd22.gz or initrd.gz).
 
 With correct config file you simply start "aranym-mmu -l -N" and that's it.
 
-## GEM Clipboard Integration ##
-
-[[GEM Clipboard Integration|gem_clipbrd]]
-
 
 ## Programming for ARAnyM ##
 

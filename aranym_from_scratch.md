@@ -44,7 +44,7 @@ it is created, and then you'll have to edit it to suit your needs.
 You'll also get a default nvram setting, which is VGA monitor,
 320x200x16 colors boot screen and some other default setting for date
 format, keyboard and country. You can change it by using a nvram
-utility like *bootconf* [[(5)|afs/links]].
+utility like *bootconf* [[(5)|afs-links#useimet-link]].
 
 
 ## Setup the operating system ##
@@ -60,18 +60,18 @@ Falcon 030. There are some dumping software that can read it from your
 Falcon for use with ARAnyM.
 
 You can also use a more recent license-free operating system ROM image,
-that is EmuTOS [[(13)|afs/links]].
+that is EmuTOS [[(13)|afs-links#emutos-link]].
 
 The latest possibility is to use Linux/m68k kernel as an alternative
 OS. Running it requires ARAnyM to be compiled with MMU (so you'll get
 no JIT, and using MMU slows down the m68k emulation a lot) and Lilo
 (Linux loader) support.
 
-[[TOS configuration|afs/setup_tos]]
+[[TOS configuration|afs-setup_tos]]
 
-[[EmuTOS configuration|afs/setup_emutos]]
+[[EmuTOS configuration|afs-setup_emutos]]
 
-[[Linux/m68k configuration|afs/setup_linux]]
+[[Linux/m68k configuration|afs-setup_linux]]
 
 ## Create and setup a floppy disk image ##
 
@@ -87,7 +87,7 @@ the configuration file, line **Floppy=** in **[GLOBAL]** section.
 
 But we must create one first, before ARAnyM can use it.
 
-[[Under Linux and maybe other Unix-like systems|afs/floppy_unix]]
+[[Under Linux and maybe other Unix-like systems|afs-floppy_unix]]
 
 Under Windows you can use
 [![WWW](www.png) VFD](http://chitchat.at.infoseek.co.jp/vmware/vfd.html) to create and
@@ -99,15 +99,15 @@ I won't explain how to use a real hard disk from your old Atari
 computer, it is safer to use a blank disk image to test. So, I will
 make it using TOS.
 
-[[Create the hard disk image|afs/hd_create]]
+[[Create the hard disk image|afs-hd_create]]
 
-[[Partition the hard disk image from Atari side|afs/hd_partition_atari]]
+[[Partition the hard disk image from Atari side|afs-hd_partition_atari]]
 
-[[Partition the hard disk image from host side, under Linux|afs/hd_partition_linux]]
+[[Partition the hard disk image from host side, under Linux|afs-hd_partition_linux]]
 
 ## Direct partition access (host or image) ##
 
-[[Create and format ext2 filesystem in a disk image|afs/partition]]
+[[Create and format ext2 filesystem in a disk image|afs-partition]]
 
 ## ARAnyM specific drivers ##
 
@@ -122,29 +122,31 @@ They come in various forms: TOS residents, Metados drivers, MiNT
 drivers, LDG libraries, and so on.
 
 MetaDOS drivers (.BOS and .DOS) requires installation of MetaDOS
-[[(2)|afs/links]] [[(4)|afs/links]] [[(17)|afs/links]], BetaDOS
-[[(6)|afs/links]] [[(2)|afs/links]], Spin [[(2)|afs/links]]
-[[(4)|afs/links]] or ExtenDOS [[(11)|afs/links]] in AUTO folder on boot
+[[(2)|afs-links#chapelie-link]] [[(4)|afs-links#lip6-link]] [[(17)|afs-links#funet-link]], BetaDOS
+[[(6)|afs-links#uranderson-link]] [[(2)|afs-links#chapelie-link]], Spin [[(2)|afs-links#chapelie-link]]
+[[(4)|afs-links#lip6-link]] or ExtenDOS [[(11)|afs-links#anodyne-link]] in AUTO folder on boot
 drive. MiNT drivers (.XFS, .XDD and .XIF) requires installation of MiNT
-kernel. The OSmesa library 'osmesa.ldg' requires LDG [[(14)|afs/links]]
+kernel. The OSmesa library 'osmesa.ldg' requires LDG [[(14)|afs-links#ldg-link]]
 installation. All the other drivers must be run from the AUTO folder,
 before the MiNT kernel if present.
 
-[[Audio driver|afs/nf_audio]]
+[[Audio driver|afs-nf_audio]]
 
-[[CD-ROM driver|afs/nf_cdrom]]
+[[CD-ROM driver|afs-nf_cdrom]]
 
-[[FVDI driver|afs/nf_vdi]]
+[[FVDI driver|afs-nf_vdi]]
 
-[[Host filesystem driver|afs/nf_hostfs]]
+[[Host filesystem driver|afs-nf_hostfs]]
 
-[[JPEG decoder|afs/nf_jpeg]]
+[[JPEG decoder|afs-nf_jpeg]]
 
-[[Network driver|afs/nf_ethernet]]
+[[Network driver|afs-nf_ethernet]]
 
-[[OSMesa driver|afs/nf_osmesa]]
+[[OSMesa driver|afs-nf_osmesa]]
 
-[[PCIBIOS driver|afs/nf_pci]]
+[[PCIBIOS driver|afs-nf_pci]]
+
+[[GEM Clipboard Integration|gem_clipbrd]]
 
 ## MiNT setup ##
 
@@ -154,11 +156,11 @@ drivers, new filesystems, and so on. Using it under ARAnyM gives you
 more power, because some ARAnyM specific drivers requires MiNT to be
 used.
 
-[[MiNT base installation|afs/mint_base]]
+[[MiNT base installation|afs-mint_base]]
 
 # Links to needed Atari softwares #
 
-[[Links page|afs/links]]
+[[Links page|afs-links]]
 
 ----
 
