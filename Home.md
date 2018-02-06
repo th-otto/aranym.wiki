@@ -15,7 +15,7 @@ The intention of this [![Wiki](wiki.ico) wiki](http://en.wikipedia.org/wiki/wiki
 
 [[Various ARAnyM host platforms and their problems|platform_specific_information]]
 
-[[Host<->Atari communication: Native Features|natfeats/about]]
+[[Host<->Atari communication: Native Features|natfeats-about]]
 
 [[Speed tests|speedtest]]
 
